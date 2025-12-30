@@ -1,0 +1,7 @@
+{
+  "name": "Quetane IA ",
+  "description": "An intelligent 24/7 assistant management dashboard for Quetane Investments, featuring AI-powered automated responses, analytics, and service configuration.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
